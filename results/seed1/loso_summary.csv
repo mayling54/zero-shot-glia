@@ -1,0 +1,4 @@
+method,median,min,max,count
+HVG + LR,0.961,0.599,0.994,12
+PCA + LR,0.983,0.55,0.998,12
+PCA + kNN,0.961,0.606,0.997,12

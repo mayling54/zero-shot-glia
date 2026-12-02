@@ -1,0 +1,102 @@
+== start Tue Dec  1 20:10:42 EST 2026
+[     2s] scGPT: (47139, 512)
+[     2s] scGPT cancer: (47139, 512)
+[     2s] Geneformer: (47139, 768)
+[     2s] Geneformer cancer: (47139, 768)
+[     2s] skip Pombo2021: needs >=20 malignant and >=20 non-malignant cells
+[    16s] Couturier2020: PCA + kNN 0.993  PCA + LR 0.991  HVG + LR 0.988  scGPT + kNN 0.984  scGPT + LR 0.993  scGPT cancer + kNN 0.993  scGPT cancer + LR 0.996  Geneformer + kNN 0.988  Geneformer + LR 0.996  Geneformer cancer + kNN 0.993  Geneformer cancer + LR 0.994
+[    28s] Richards2021: PCA + kNN 0.996  PCA + LR 0.998  HVG + LR 0.994  scGPT + kNN 0.997  scGPT + LR 0.998  scGPT cancer + kNN 0.998  scGPT cancer + LR 0.999  Geneformer + kNN 0.997  Geneformer + LR 0.997  Geneformer cancer + kNN 0.998  Geneformer cancer + LR 0.998
+[    40s] Johnson2020: PCA + kNN 0.996  PCA + LR 0.992  HVG + LR 0.988  scGPT + kNN 0.993  scGPT + LR 0.993  scGPT cancer + kNN 0.994  scGPT cancer + LR 0.996  Geneformer + kNN 0.993  Geneformer + LR 0.991  Geneformer cancer + kNN 0.994  Geneformer cancer + LR 0.994
+[    40s] skip Mathewson2021: needs >=20 malignant and >=20 non-malignant cells
+[    53s] Neftel2019: PCA + kNN 0.988  PCA + LR 0.988  HVG + LR 0.980  scGPT + kNN 0.986  scGPT + LR 0.987  scGPT cancer + kNN 0.986  scGPT cancer + LR 0.795  Geneformer + kNN 0.978  Geneformer + LR 0.964  Geneformer cancer + kNN 0.988  Geneformer cancer + LR 0.983
+[    64s] Bhaduri2020: PCA + kNN 0.768  PCA + LR 0.766  HVG + LR 0.768  scGPT + kNN 0.762  scGPT + LR 0.767  scGPT cancer + kNN 0.867  scGPT cancer + LR 0.966  Geneformer + kNN 0.762  Geneformer + LR 0.767  Geneformer cancer + kNN 0.766  Geneformer cancer + LR 0.771
+[    77s] Wang2020: PCA + kNN 0.979  PCA + LR 0.986  HVG + LR 0.988  scGPT + kNN 0.978  scGPT + LR 0.986  scGPT cancer + kNN 0.990  scGPT cancer + LR 0.992  Geneformer + kNN 0.974  Geneformer + LR 0.990  Geneformer cancer + kNN 0.989  Geneformer cancer + LR 0.992
+[    89s] Yuan2018: PCA + kNN 0.951  PCA + LR 0.980  HVG + LR 0.926  scGPT + kNN 0.888  scGPT + LR 0.986  scGPT cancer + kNN 0.991  scGPT cancer + LR 0.983  Geneformer + kNN 0.977  Geneformer + LR 0.986  Geneformer cancer + kNN 0.985  Geneformer cancer + LR 0.982
+[   101s] Wu2020: PCA + kNN 0.608  PCA + LR 0.548  HVG + LR 0.593  scGPT + kNN 0.620  scGPT + LR 0.886  scGPT cancer + kNN 0.965  scGPT cancer + LR 0.583  Geneformer + kNN 0.763  Geneformer + LR 0.526  Geneformer cancer + kNN 0.671  Geneformer cancer + LR 0.536
+[   113s] Wang2019: PCA + kNN 0.966  PCA + LR 0.962  HVG + LR 0.956  scGPT + kNN 0.978  scGPT + LR 0.985  scGPT cancer + kNN 0.991  scGPT cancer + LR 0.985  Geneformer + kNN 0.982  Geneformer + LR 0.962  Geneformer cancer + kNN 0.977  Geneformer cancer + LR 0.971
+[   113s] skip Goswami2019: needs >=20 malignant and >=20 non-malignant cells
+[   123s] Zhao2020: PCA + kNN 0.888  PCA + LR 0.895  HVG + LR 0.849  scGPT + kNN 0.921  scGPT + LR 0.958  scGPT cancer + kNN 0.900  scGPT cancer + LR 0.957  Geneformer + kNN 0.948  Geneformer + LR 0.938  Geneformer cancer + kNN 0.968  Geneformer cancer + LR 0.942
+[   135s] Yu2020: PCA + kNN 0.966  PCA + LR 0.980  HVG + LR 0.966  scGPT + kNN 0.938  scGPT + LR 0.941  scGPT cancer + kNN 0.959  scGPT cancer + LR 0.924  Geneformer + kNN 0.786  Geneformer + LR 0.925  Geneformer cancer + kNN 0.869  Geneformer cancer + LR 0.939
+[   146s] Darmanis2017: PCA + kNN 0.946  PCA + LR 0.898  HVG + LR 0.932  scGPT + kNN 0.896  scGPT + LR 0.962  scGPT cancer + kNN 0.896  scGPT cancer + LR 0.983  Geneformer + kNN 0.889  Geneformer + LR 0.915  Geneformer cancer + kNN 0.893  Geneformer cancer + LR 0.958
+[   146s] skip Sankowski2019: needs >=20 malignant and >=20 non-malignant cells
+[   148s] baseline check vs results/loso_results.csv: 36 rows, max |diff| 0.0000
+                         balanced_accuracy  auroc  sensitivity  specificity     f1
+method                                                                            
+scGPT cancer + kNN                   0.988  0.996        0.997        0.982  0.992
+scGPT + LR                           0.985  0.997        0.993        0.975  0.993
+scGPT cancer + LR                    0.983  0.997        0.996        0.981  0.984
+Geneformer cancer + kNN              0.981  0.991        0.997        0.975  0.993
+PCA + LR                             0.980  0.997        0.994        0.980  0.990
+Geneformer cancer + LR               0.976  0.996        0.989        0.982  0.986
+Geneformer + kNN                     0.975  0.992        0.998        0.955  0.989
+PCA + kNN                            0.966  0.989        0.994        0.952  0.992
+Geneformer + LR                      0.963  0.995        0.993        0.977  0.978
+HVG + LR                             0.961  0.994        0.981        0.974  0.978
+scGPT + kNN                          0.958  0.989        0.997        0.958  0.984
+[   148s] done. 0 convergence warnings. Outputs in results/fm/loso
+                         median_balanced_accuracy     q25     q75     min     max  median_auroc  median_sensitivity  median_specificity  median_f1  n_studies
+method                                                                                                                                                       
+PCA + kNN                                  0.9658  0.9313  0.9889  0.6076  0.9960        0.9889              0.9944              0.9519     0.9916         12
+PCA + LR                                   0.9803  0.8969  0.9889  0.5480  0.9978        0.9975              0.9936              0.9797     0.9898         12
+HVG + LR                                   0.9610  0.9067  0.9878  0.5929  0.9937        0.9938              0.9813              0.9744     0.9775         12
+scGPT + kNN                                0.9578  0.8938  0.9849  0.6202  0.9969        0.9895              0.9969              0.9583     0.9838         12
+scGPT + LR                                 0.9852  0.9537  0.9888  0.7674  0.9978        0.9974              0.9930              0.9754     0.9926         12
+scGPT cancer + kNN                         0.9879  0.9442  0.9913  0.8672  0.9981        0.9958              0.9974              0.9817     0.9924         12
+scGPT cancer + LR                          0.9830  0.9484  0.9926  0.5826  0.9986        0.9972              0.9960              0.9809     0.9837         12
+Geneformer + kNN                           0.9754  0.8633  0.9836  0.7623  0.9975        0.9916              0.9981              0.9550     0.9888         12
+Geneformer + LR                            0.9628  0.9222  0.9900  0.5256  0.9970        0.9950              0.9929              0.9770     0.9784         12
+Geneformer cancer + kNN                    0.9810  0.8870  0.9903  0.6706  0.9983        0.9908              0.9970              0.9746     0.9933         12
+Geneformer cancer + LR                     0.9764  0.9413  0.9924  0.5359  0.9984        0.9964              0.9888              0.9820     0.9856         12
+               family                  method        reference  median_diff  n_method_better      p  p_holm
+    A: FM vs baseline             scGPT + kNN        PCA + kNN      -0.0020                4 0.3804  1.0000
+    A: FM vs baseline             scGPT + kNN         PCA + LR      -0.0019                4 0.5059  1.0000
+    A: FM vs baseline             scGPT + kNN         HVG + LR       0.0000                6 0.8647  1.0000
+    A: FM vs baseline              scGPT + LR        PCA + kNN       0.0046                8 0.1099  1.0000
+    A: FM vs baseline              scGPT + LR         PCA + LR       0.0018                8 0.0537  1.0000
+    A: FM vs baseline              scGPT + LR         HVG + LR       0.0065                9 0.0210  0.5039
+    A: FM vs baseline      scGPT cancer + kNN        PCA + kNN       0.0066                8 0.1572  1.0000
+    A: FM vs baseline      scGPT cancer + kNN         PCA + LR       0.0026                9 0.0547  1.0000
+    A: FM vs baseline      scGPT cancer + kNN         HVG + LR       0.0059               10 0.0522  1.0000
+    A: FM vs baseline       scGPT cancer + LR        PCA + kNN       0.0079                9 0.3394  1.0000
+    A: FM vs baseline       scGPT cancer + LR         PCA + LR       0.0048               10 0.1294  1.0000
+    A: FM vs baseline       scGPT cancer + LR         HVG + LR       0.0079                9 0.2256  1.0000
+    A: FM vs baseline        Geneformer + kNN        PCA + kNN      -0.0038                5 0.9097  1.0000
+    A: FM vs baseline        Geneformer + kNN         PCA + LR      -0.0032                4 0.6772  1.0000
+    A: FM vs baseline        Geneformer + kNN         HVG + LR       0.0020                7 0.6772  1.0000
+    A: FM vs baseline         Geneformer + LR        PCA + kNN      -0.0026                5 0.5186  1.0000
+    A: FM vs baseline         Geneformer + LR         PCA + LR       0.0004                6 0.9097  1.0000
+    A: FM vs baseline         Geneformer + LR         HVG + LR       0.0020                7 0.8501  1.0000
+    A: FM vs baseline Geneformer cancer + kNN        PCA + kNN       0.0013                7 0.4648  1.0000
+    A: FM vs baseline Geneformer cancer + kNN         PCA + LR       0.0021                9 0.1763  1.0000
+    A: FM vs baseline Geneformer cancer + kNN         HVG + LR       0.0057                9 0.1763  1.0000
+    A: FM vs baseline  Geneformer cancer + LR        PCA + kNN       0.0023                8 0.4697  1.0000
+    A: FM vs baseline  Geneformer cancer + LR         PCA + LR       0.0026                9 0.3013  1.0000
+    A: FM vs baseline  Geneformer cancer + LR         HVG + LR       0.0050               10 0.1514  1.0000
+B: cancer vs standard      scGPT cancer + kNN      scGPT + kNN       0.0101               10 0.0244  0.0732
+B: cancer vs standard       scGPT cancer + LR       scGPT + LR       0.0005                7 0.9697  0.9697
+B: cancer vs standard Geneformer cancer + kNN Geneformer + kNN       0.0045               10 0.0923  0.1846
+B: cancer vs standard  Geneformer cancer + LR  Geneformer + LR       0.0039               10 0.0161  0.0645
+/Users/maylingchen/Johns Hopkins/compgen-prelim/plot_fm_results.py:123: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  ax.boxplot(v, positions=[yi], vert=False, widths=0.55, showfliers=False, patch_artist=True,
+/Users/maylingchen/Johns Hopkins/compgen-prelim/plot_fm_results.py:123: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  ax.boxplot(v, positions=[yi], vert=False, widths=0.55, showfliers=False, patch_artist=True,
+/Users/maylingchen/Johns Hopkins/compgen-prelim/plot_fm_results.py:123: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  ax.boxplot(v, positions=[yi], vert=False, widths=0.55, showfliers=False, patch_artist=True,
+/Users/maylingchen/Johns Hopkins/compgen-prelim/plot_fm_results.py:123: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  ax.boxplot(v, positions=[yi], vert=False, widths=0.55, showfliers=False, patch_artist=True,
+/Users/maylingchen/Johns Hopkins/compgen-prelim/plot_fm_results.py:123: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  ax.boxplot(v, positions=[yi], vert=False, widths=0.55, showfliers=False, patch_artist=True,
+/Users/maylingchen/Johns Hopkins/compgen-prelim/plot_fm_results.py:123: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  ax.boxplot(v, positions=[yi], vert=False, widths=0.55, showfliers=False, patch_artist=True,
+/Users/maylingchen/Johns Hopkins/compgen-prelim/plot_fm_results.py:123: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  ax.boxplot(v, positions=[yi], vert=False, widths=0.55, showfliers=False, patch_artist=True,
+/Users/maylingchen/Johns Hopkins/compgen-prelim/plot_fm_results.py:123: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  ax.boxplot(v, positions=[yi], vert=False, widths=0.55, showfliers=False, patch_artist=True,
+/Users/maylingchen/Johns Hopkins/compgen-prelim/plot_fm_results.py:123: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  ax.boxplot(v, positions=[yi], vert=False, widths=0.55, showfliers=False, patch_artist=True,
+/Users/maylingchen/Johns Hopkins/compgen-prelim/plot_fm_results.py:123: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  ax.boxplot(v, positions=[yi], vert=False, widths=0.55, showfliers=False, patch_artist=True,
+/Users/maylingchen/Johns Hopkins/compgen-prelim/plot_fm_results.py:123: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  ax.boxplot(v, positions=[yi], vert=False, widths=0.55, showfliers=False, patch_artist=True,
+wrote tables and figures to results/fm/loso
+== end Tue Dec  1 20:13:16 EST 2026

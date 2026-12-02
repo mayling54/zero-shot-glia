@@ -1,0 +1,21 @@
+{
+ "n_cells_tokenized": 47139,
+ "dictionaries": {
+  "gene_median_file": "/Users/maylingchen/Johns Hopkins/compgen-prelim/models/Geneformer/geneformer/gene_median_dictionary_gc104M.pkl",
+  "token_dictionary_file": "/Users/maylingchen/Johns Hopkins/compgen-prelim/models/Geneformer/geneformer/token_dictionary_gc104M.pkl",
+  "gene_mapping_file": "/Users/maylingchen/Johns Hopkins/compgen-prelim/models/Geneformer/geneformer/ensembl_mapping_dict_gc104M.pkl"
+ },
+ "settings": {
+  "model_version": "V2",
+  "model_input_size": 4096,
+  "special_token": true,
+  "collapse_gene_ids": true,
+  "target_sum": 10000
+ },
+ "genes_in_token_dict": 17609,
+ "genes_total": 27983,
+ "per_cell_frac_counts_in_dict_median": 0.9408215880393982,
+ "length_median": 1723.0,
+ "length_max": 4096,
+ "frac_cells_truncated_at_4096": 0.11665499904537643
+}

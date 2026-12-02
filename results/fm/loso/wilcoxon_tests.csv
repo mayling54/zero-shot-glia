@@ -1,0 +1,29 @@
+family,method,reference,n_studies,median_diff,mean_diff,n_method_better,n_reference_better,n_ties,W,p,p_holm,significant_holm_0.05
+A: FM vs baseline,scGPT + kNN,PCA + kNN,12,-0.00195,-0.00842,4,8,0,27.0,0.38037,1.0,False
+A: FM vs baseline,scGPT + kNN,PCA + LR,12,-0.0019,-0.00353,4,8,0,30.0,0.50586,1.0,False
+A: FM vs baseline,scGPT + kNN,HVG + LR,12,0.0,0.00121,6,6,0,36.5,0.86475,1.0,False
+A: FM vs baseline,scGPT + LR,PCA + kNN,12,0.0046,0.03318,8,4,0,18.0,0.10986,1.0,False
+A: FM vs baseline,scGPT + LR,PCA + LR,12,0.0018,0.03808,8,3,1,11.0,0.05371,1.0,False
+A: FM vs baseline,scGPT + LR,HVG + LR,12,0.0065,0.04282,9,3,0,10.0,0.021,0.50391,False
+A: FM vs baseline,scGPT cancer + kNN,PCA + kNN,12,0.0066,0.04051,8,4,0,20.5,0.15723,1.0,False
+A: FM vs baseline,scGPT cancer + kNN,PCA + LR,12,0.0026,0.0454,9,3,0,14.5,0.05469,1.0,False
+A: FM vs baseline,scGPT cancer + kNN,HVG + LR,12,0.0059,0.05014,10,2,0,14.0,0.05225,1.0,False
+A: FM vs baseline,scGPT cancer + LR,PCA + kNN,12,0.0079,0.00958,9,3,0,26.0,0.33936,1.0,False
+A: FM vs baseline,scGPT cancer + LR,PCA + LR,12,0.0048,0.01447,10,2,0,19.0,0.12939,1.0,False
+A: FM vs baseline,scGPT cancer + LR,HVG + LR,12,0.0079,0.01921,9,3,0,23.0,0.22559,1.0,False
+A: FM vs baseline,Geneformer + kNN,PCA + kNN,12,-0.00375,-0.00045,5,7,0,37.0,0.90967,1.0,False
+A: FM vs baseline,Geneformer + kNN,PCA + LR,12,-0.00325,0.00444,4,8,0,33.0,0.67725,1.0,False
+A: FM vs baseline,Geneformer + kNN,HVG + LR,12,0.002,0.00918,7,5,0,33.0,0.67725,1.0,False
+A: FM vs baseline,Geneformer + LR,PCA + kNN,12,-0.00265,-0.00726,5,7,0,30.0,0.51855,1.0,False
+A: FM vs baseline,Geneformer + LR,PCA + LR,12,0.0004,-0.00237,6,6,0,37.0,0.90967,1.0,False
+A: FM vs baseline,Geneformer + LR,HVG + LR,12,0.00205,0.00237,7,5,0,36.0,0.8501,1.0,False
+A: FM vs baseline,Geneformer cancer + kNN,PCA + kNN,12,0.00135,0.00401,7,4,1,24.0,0.46484,1.0,False
+A: FM vs baseline,Geneformer cancer + kNN,PCA + LR,12,0.00215,0.0089,9,3,0,21.0,0.17627,1.0,False
+A: FM vs baseline,Geneformer cancer + kNN,HVG + LR,12,0.0057,0.01364,9,3,0,21.0,0.17627,1.0,False
+A: FM vs baseline,Geneformer cancer + LR,PCA + kNN,12,0.00235,0.00144,8,4,0,29.0,0.46973,1.0,False
+A: FM vs baseline,Geneformer cancer + LR,PCA + LR,12,0.0026,0.00633,9,3,0,25.0,0.30127,1.0,False
+A: FM vs baseline,Geneformer cancer + LR,HVG + LR,12,0.00505,0.01108,10,2,0,20.0,0.15137,1.0,False
+B: cancer vs standard,scGPT cancer + kNN,scGPT + kNN,12,0.01015,0.04893,10,1,1,8.0,0.02441,0.07324,False
+B: cancer vs standard,scGPT cancer + LR,scGPT + LR,12,0.00055,-0.02361,7,5,0,38.0,0.96973,0.96973,False
+B: cancer vs standard,Geneformer cancer + kNN,Geneformer + kNN,12,0.00455,0.00446,10,2,0,17.0,0.09229,0.18457,False
+B: cancer vs standard,Geneformer cancer + LR,Geneformer + LR,12,0.00395,0.0087,10,2,0,9.0,0.01611,0.06445,False

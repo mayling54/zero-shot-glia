@@ -1,0 +1,41 @@
+{
+ "h5ad": "/Users/maylingchen/Johns Hopkins/compgen-prelim/data/fm_subsample_seed0_cap3000.h5ad",
+ "embeddings_used": {
+  "scgpt_human": "scGPT",
+  "scgpt_pancancer": "scGPT cancer",
+  "geneformer_v2_104m": "Geneformer",
+  "geneformer_v2_104m_clcancer": "Geneformer cancer"
+ },
+ "n_cells": 47139,
+ "n_folds": 12,
+ "folds": [
+  "Couturier2020",
+  "Richards2021",
+  "Johnson2020",
+  "Neftel2019",
+  "Bhaduri2020",
+  "Wang2020",
+  "Yuan2018",
+  "Wu2020",
+  "Wang2019",
+  "Zhao2020",
+  "Yu2020",
+  "Darmanis2017"
+ ],
+ "methods": [
+  "PCA + kNN",
+  "PCA + LR",
+  "HVG + LR",
+  "scGPT + kNN",
+  "scGPT + LR",
+  "scGPT cancer + kNN",
+  "scGPT cancer + LR",
+  "Geneformer + kNN",
+  "Geneformer + LR",
+  "Geneformer cancer + kNN",
+  "Geneformer cancer + LR"
+ ],
+ "convergence_warnings": [],
+ "baseline_check_max_abs_diff": 0.0,
+ "runtime_s": 148
+}

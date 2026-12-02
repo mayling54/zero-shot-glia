@@ -1,0 +1,116 @@
+Verify started: Wed Nov 11 22:25:49 EST 2026
+== 1/4 Follow-up: cell types, label check, errors in hard studies ==
+cell_type      B cell  astrocyte  dendritic cell  endothelial cell  macrophage  malignant cell  mast cell  mature T cell  microglial cell  monocyte  mural cell  natural killer cell  neuron  oligodendrocyte  oligodendrocyte precursor cell  plasma cell  radial glial cell
+study                                                                                                                                                                                                                                                                        
+Bhaduri2020         4         68              15                44        1904            8781          0             78              633       147          85                   11       1              369                               2            1               2791
+Couturier2020      27          2             453               116        9517           34081         10           1396            10765      2583         523                   28       0             4559                              28           14                 12
+Darmanis2017        0         79              28                12        1134            1087          1              6              505       168          37                    0      19               80                             374            2                  1
+Goswami2019        67          0             116                 3        2999              17          0            769             1527       397           6                   21       0               73                               0            2                  0
+Johnson2020        12          5             110                 7        4063           21013          9             60             1585       933          11                    7       0             1364                              47            7                  1
+Mathewson2021       6          0               1                 0          60              28          2          24106                6        24           0                   68       0                9                               0            0                  0
+Neftel2019          1          3             296                15        3411           12698         92            270             1258       292          59                   22       1              486                              17          107                  2
+Pombo2021        1043          0            2545                 0       22530             116        179          24812            17635      8522           2                 2210       0                4                               0          383                  0
+Richards2021       44          0             232                42        6250           12313          0           1089            16621       339          15                   75       0             3465                               0            0                  0
+Sankowski2019       2          0               4                 0         293               3          0             71             1735        19           0                    5       0                7                               0            0                  0
+Wang2019            0          0               0                60         566            8353          0             89              911         3          15                    9       1               73                               1            1                  0
+Wang2020            0          0               0                98         331           11608         70             16              190        19          15                    1       0               88                               1            0                  0
+Wu2020             40          0              67                52        4618            1712          7           1135              502       396         367                   22       0             1293                               0            0                  0
+Yu2020              3         16              29                 8         392            2803          2            285              470       161           7                    9       0              431                              22           55                  0
+Yuan2018            1          0              37               195         666           10523          1             53              217       169         256                    0       0               80                               4            0                  0
+Zhao2020            0          0              28                21        2400            2385          0             22              162        43          20                    1       0              100                               0            0                  0
+
+annotation_level_1:
+annotation_level_1  Neoplastic  Non-neoplastic
+cell_type                                     
+malignant cell          127521               0
+other cell types             0          211043
+
+iCNV:
+iCNV              aneuploid  diploid  nan
+cell_type                                
+malignant cell        97649    29754  118
+other cell types       8708   202062  273
+
+Bhaduri2020 (PCA + kNN): sensitivity 0.993 (malignant called malignant), specificity 0.544 (non-malignant called non-malignant)
+        cell_type annotation_level_3   n  n_wrong       study
+radial glial cell                 RG 553      553 Bhaduri2020
+       macrophage            TAM-BDM 422        8 Bhaduri2020
+   malignant cell           MES-like 884        8 Bhaduri2020
+        astrocyte          Astrocyte  18        5 Bhaduri2020
+  oligodendrocyte    Oligodendrocyte  77        4 Bhaduri2020
+   malignant cell           OPC-like 202        3 Bhaduri2020
+  microglial cell             TAM-MG 126        2 Bhaduri2020
+       mural cell         Mural cell  16        2 Bhaduri2020
+
+Wu2020 (PCA + kNN): sensitivity 0.215 (malignant called malignant), specificity 1.000 (non-malignant called non-malignant)
+     cell_type annotation_level_3   n  n_wrong  study
+malignant cell           OPC-like 299      251 Wu2020
+malignant cell            AC-like 155      124 Wu2020
+malignant cell           MES-like  33        8 Wu2020
+
+Zhao2020 (PCA + kNN): sensitivity 0.986 (malignant called malignant), specificity 0.789 (non-malignant called non-malignant)
+      cell_type annotation_level_3    n  n_wrong    study
+     macrophage            TAM-BDM 1390      315 Zhao2020
+ malignant cell           MES-like  824       16 Zhao2020
+oligodendrocyte    Oligodendrocyte   56       16 Zhao2020
+  mature T cell            CD4/CD8   13        5 Zhao2020
+ dendritic cell                 DC   16        4 Zhao2020
+ malignant cell           OPC-like  296        3 Zhao2020
+microglial cell             TAM-MG   99        2 Zhao2020
+       monocyte               Mono   23        1 Zhao2020
+
+done
+== Robustness: seed 1 (cap 3000) ==
+[     1s] subsample: 47,139 cells (cap 3000/study)
+[    11s] skip Pombo2021: needs >=20 malignant and >=20 non-malignant cells
+[    15s] skip Mathewson2021: needs >=20 malignant and >=20 non-malignant cells
+[    27s] skip Goswami2019: needs >=20 malignant and >=20 non-malignant cells
+[    31s] skip Sankowski2019: needs >=20 malignant and >=20 non-malignant cells
+           median    min    max  count
+HVG + LR    0.961  0.599  0.994     12
+PCA + LR    0.983  0.550  0.998     12
+PCA + kNN   0.961  0.606  0.997     12
+== Robustness: seed 2 (cap 3000) ==
+[     1s] subsample: 47,139 cells (cap 3000/study)
+[    11s] skip Pombo2021: needs >=20 malignant and >=20 non-malignant cells
+[    15s] skip Mathewson2021: needs >=20 malignant and >=20 non-malignant cells
+[    24s] skip Goswami2019: needs >=20 malignant and >=20 non-malignant cells
+[    28s] skip Sankowski2019: needs >=20 malignant and >=20 non-malignant cells
+           median    min    max  count
+HVG + LR    0.965  0.644  0.992     12
+PCA + LR    0.981  0.545  0.996     12
+PCA + kNN   0.965  0.637  0.997     12
+== Robustness: cap 6000 (seed 0) ==
+[     1s] subsample: 87,544 cells (cap 6000/study)
+[    13s] skip Pombo2021: needs >=20 malignant and >=20 non-malignant cells
+[    26s] skip Mathewson2021: needs >=20 malignant and >=20 non-malignant cells
+[    50s] skip Goswami2019: needs >=20 malignant and >=20 non-malignant cells
+[    62s] skip Sankowski2019: needs >=20 malignant and >=20 non-malignant cells
+           median    min    max  count
+HVG + LR    0.965  0.555  0.995     12
+PCA + LR    0.981  0.547  0.998     12
+PCA + kNN   0.967  0.589  0.998     12
+== Comparison ==
+Median balanced accuracy per run:
+run        cap 6000 (seed 0)  main (seed 0, cap 3000)  seed 1  seed 2
+method                                                               
+HVG + LR               0.965                    0.961   0.961   0.965
+PCA + LR               0.981                    0.980   0.983   0.981
+PCA + kNN              0.967                    0.966   0.961   0.965
+
+Lowest of the 3 methods, per study and run:
+run            cap 6000 (seed 0)  main (seed 0, cap 3000)  seed 1  seed 2
+study                                                                    
+Wu2020                     0.547                    0.548   0.550   0.545
+Bhaduri2020                0.760                    0.766   0.765   0.758
+Zhao2020                   0.872                    0.849   0.861   0.857
+Darmanis2017               0.899                    0.898   0.903   0.893
+Yuan2018                   0.934                    0.926   0.938   0.940
+Wang2019                   0.965                    0.956   0.948   0.958
+Yu2020                     0.964                    0.966   0.964   0.968
+Neftel2019                 0.977                    0.983   0.980   0.984
+Wang2020                   0.985                    0.978   0.989   0.982
+Couturier2020              0.987                    0.988   0.989   0.988
+Johnson2020                0.994                    0.988   0.993   0.989
+Richards2021               0.995                    0.994   0.994   0.992
+Verify finished: Wed Nov 11 22:28:13 EST 2026

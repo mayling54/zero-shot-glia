@@ -1,0 +1,23 @@
+cell_type,annotation_level_3,n,n_wrong,study
+radial glial cell,RG,553,553,Bhaduri2020
+macrophage,TAM-BDM,422,8,Bhaduri2020
+malignant cell,MES-like,884,8,Bhaduri2020
+astrocyte,Astrocyte,18,5,Bhaduri2020
+oligodendrocyte,Oligodendrocyte,77,4,Bhaduri2020
+malignant cell,OPC-like,202,3,Bhaduri2020
+microglial cell,TAM-MG,126,2,Bhaduri2020
+mural cell,Mural cell,16,2,Bhaduri2020
+malignant cell,AC-like,611,1,Bhaduri2020
+mature T cell,CD4/CD8,15,1,Bhaduri2020
+neuron,Neuron,1,1,Bhaduri2020
+malignant cell,OPC-like,299,251,Wu2020
+malignant cell,AC-like,155,124,Wu2020
+malignant cell,MES-like,33,8,Wu2020
+macrophage,TAM-BDM,1390,315,Zhao2020
+malignant cell,MES-like,824,16,Zhao2020
+oligodendrocyte,Oligodendrocyte,56,16,Zhao2020
+mature T cell,CD4/CD8,13,5,Zhao2020
+dendritic cell,DC,16,4,Zhao2020
+malignant cell,OPC-like,296,3,Zhao2020
+microglial cell,TAM-MG,99,2,Zhao2020
+monocyte,Mono,23,1,Zhao2020
